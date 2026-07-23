@@ -1,0 +1,158 @@
+/* ---------- index.html: Landing / Presentación ---------- */
+.landing{
+  padding:4px 22px 28px;
+  overflow-y:auto;
+  flex:1;
+}
+
+.hero{
+  padding:26px 4px 30px;
+  text-align:left;
+}
+.hero-badge{
+  display:inline-block;
+  font-size:11px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--cream);
+  background:rgba(156,43,37,.18);
+  border:1px solid var(--red);
+  padding:5px 12px;
+  border-radius:var(--radius-sm);
+  margin-bottom:16px;
+}
+.hero-title{
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:30px;
+  line-height:1.18;
+  margin:0 0 10px;
+  font-weight:700;
+}
+.hero-sub{
+  font-size:14px;
+  color:var(--text-dim);
+  line-height:1.5;
+  margin:0 0 22px;
+  max-width:36ch;
+}
+.btn-cta{
+  display:block;
+  width:100%;
+  padding:15px;
+  border:1.5px solid var(--red);
+  border-radius:var(--radius-sm);
+  background:var(--red);
+  color:var(--cream);
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:.3px;
+  text-align:center;
+  text-decoration:none;
+  cursor:pointer;
+  transition:transform .15s ease;
+  box-sizing:border-box;
+}
+.btn-cta:active{ transform:scale(.98); }
+
+.landing-section{ margin-top:32px; }
+.landing-heading{
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  color:var(--text-faint);
+  font-weight:700;
+  margin:0 0 14px;
+  padding-bottom:8px;
+  border-bottom:1px solid var(--border);
+}
+
+/* Team */
+.team-grid{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.team-card{
+  display:flex;
+  align-items:flex-start;
+  gap:13px;
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:14px 16px;
+}
+.team-avatar{
+  width:46px;height:46px;
+  border-radius:50%;
+  background:var(--bg);
+  border:1.5px solid var(--red);
+  color:var(--cream);
+  display:flex;align-items:center;justify-content:center;
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:15px;
+  font-weight:700;
+  flex-shrink:0;
+}
+.team-info{ min-width:0; }
+.team-name{ font-size:14.5px; font-weight:700; margin-bottom:2px; }
+.team-role{ font-size:11px; color:var(--text-dim); font-weight:600; text-transform:uppercase; letter-spacing:.5px; margin-bottom:5px; }
+.team-bio{ font-size:12.5px; color:var(--text-dim); line-height:1.5; }
+
+/* Services showcase */
+.showcase-list{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.showcase-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:12px;
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  padding:13px 15px;
+}
+.showcase-main .showcase-name{ font-size:13.5px; font-weight:600; margin-bottom:3px; }
+.showcase-main .showcase-desc{ font-size:11.5px; color:var(--text-faint); line-height:1.45; max-width:32ch; }
+.showcase-main .showcase-duration{ font-size:11px; color:var(--text-dim); margin-top:5px; display:flex; align-items:center; gap:5px; }
+.showcase-price{
+  font-size:12.5px;
+  font-weight:700;
+  color:var(--cream);
+  background:var(--red);
+  padding:4px 9px;
+  border-radius:var(--radius-sm);
+  white-space:nowrap;
+  flex-shrink:0;
+  height:fit-content;
+}
+.showcase-price.note{
+  font-size:10px;
+  font-style:italic;
+  font-weight:400;
+  color:var(--text-faint);
+  background:none;
+  padding:0;
+  max-width:78px;
+  white-space:normal;
+  text-align:right;
+  line-height:1.35;
+}
+
+/* Footer info */
+.landing-footer{
+  margin-top:32px;
+  padding-top:20px;
+  border-top:1px solid var(--border);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.footer-row{
+  font-size:12px;
+  color:var(--text-dim);
+  letter-spacing:.3px;
+}
+.footer-row b{ color:var(--text-faint); font-weight:600; text-transform:uppercase; font-size:10.5px; letter-spacing:.6px; margin-right:6px; }

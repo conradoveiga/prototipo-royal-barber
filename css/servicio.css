@@ -1,0 +1,78 @@
+/* ---------- servicio.html: Elegir servicio ---------- */
+.service-list{ display:flex; flex-direction:column; gap:12px; }
+.service-card{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  background:var(--surface-2);
+  border:1.5px solid var(--border);
+  border-radius:var(--radius);
+  padding:15px 16px;
+  cursor:pointer;
+  transition:border-color .2s ease, background .2s ease, transform .15s ease;
+}
+.service-card:active{ transform:scale(.98); }
+.service-card.selected{
+  border-color:var(--red);
+  background:rgba(156,43,37,.1);
+}
+.service-icon{
+  width:44px;height:44px;
+  border-radius:var(--radius-sm);
+  background:var(--surface-3);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+  color:var(--text-dim);
+}
+.service-card.selected .service-icon{
+  background:var(--red);
+  color:var(--cream);
+}
+.service-info{ flex:1; min-width:0; }
+.service-name{ font-size:15px; font-weight:600; margin-bottom:3px; }
+.service-desc{
+  font-size:11.5px;
+  color:var(--text-faint);
+  line-height:1.4;
+  margin-bottom:6px;
+}
+.service-meta{ font-size:12.5px; color:var(--text-dim); display:flex; gap:8px; align-items:center; }
+.service-price{
+  font-size:13px;
+  font-weight:700;
+  color:var(--cream);
+  background:var(--red);
+  padding:4px 9px;
+  border-radius:var(--radius-sm);
+  white-space:nowrap;
+}
+.service-price-note{
+  font-size:10.5px;
+  font-style:italic;
+  color:var(--text-faint);
+  white-space:normal;
+  max-width:80px;
+  text-align:right;
+  line-height:1.35;
+}
+.service-radio{
+  width:19px;height:19px;
+  border-radius:50%;
+  border:1.5px solid var(--text-faint);
+  flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .2s ease;
+}
+.service-card.selected .service-radio{
+  border-color:var(--red);
+  background:var(--red);
+}
+.service-radio::after{
+  content:"";
+  width:7px;height:7px;
+  border-radius:50%;
+  background:var(--cream);
+  opacity:0;
+  transition:opacity .2s ease;
+}
+.service-card.selected .service-radio::after{ opacity:1; }

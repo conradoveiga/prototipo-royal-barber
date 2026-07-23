@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reserva confirmada — Royal Barber</title>
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/confirmacion.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="topbar">
+    <a href="index.html" class="brand" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px;">
+      <div class="brand-mark">✂</div>
+      <div class="brand-text">
+        <span class="brand-name">Royal Barber</span>
+        <span class="brand-sub">Reserva de turno</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="progress" id="progress"></div>
+
+  <div class="content">
+    <div class="confirm-wrap">
+      <div class="check-circle">
+        <div class="check-circle-inner">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+            <path d="M4 12.5L9.5 18L20 6" stroke="#0a0b0e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+      <h2 class="confirm-title">¡Reserva confirmada!</h2>
+      <p class="confirm-sub">Te esperamos, guardá tu código de reserva</p>
+      <div class="code-badge" id="bookingCode">#RB-0000</div>
+
+      <div class="summary-card" id="summaryCard"></div>
+
+      <button class="btn-restart" id="btnRestart">Hacer otra reserva</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/state.js"></script>
+<script src="js/confirmacion.js"></script>
+
+</body>
+</html>

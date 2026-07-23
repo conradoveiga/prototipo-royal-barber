@@ -1,0 +1,46 @@
+/* ---------- tusDatos.html: Tus datos ---------- */
+.field{ margin-bottom:16px; }
+.field label{
+  display:block;
+  font-size:12.5px;
+  color:var(--text-dim);
+  margin-bottom:7px;
+  font-weight:600;
+}
+.field label .opt{ color:var(--text-faint); font-weight:400; }
+.field input{
+  width:100%;
+  padding:12px 14px;
+  background:var(--surface-2);
+  border:1.5px solid var(--border);
+  border-radius:var(--radius-sm);
+  color:var(--text);
+  font-size:14.5px;
+  outline:none;
+  transition:border-color .2s ease;
+  font-family:inherit;
+}
+.field input::placeholder{ color:var(--text-faint); }
+.field input:focus{ border-color:var(--red); }
+.field input.error{ border-color:var(--danger); }
+.field-error{
+  font-size:11.5px;
+  color:var(--danger);
+  margin-top:5px;
+  display:none;
+}
+.field-error.show{ display:block; }
+
+.booking-recap{
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:14px 16px;
+  margin-bottom:20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.booking-recap .ric-icon{ color:var(--text-dim); font-size:18px; }
+.booking-recap .ric-text{ font-size:12.5px; color:var(--text-dim); line-height:1.5; }
+.booking-recap .ric-text b{ color:var(--text); font-weight:600; }

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tus datos — Royal Barber</title>
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/tusDatos.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="topbar">
+    <a href="index.html" class="brand" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px;">
+      <div class="brand-mark">✂</div>
+      <div class="brand-text">
+        <span class="brand-name">Royal Barber</span>
+        <span class="brand-sub">Reserva de turno</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="progress" id="progress"></div>
+
+  <div class="content">
+    <h2 class="step-title">Tus datos</h2>
+    <p class="step-subtitle">Los necesitamos para confirmar tu reserva</p>
+
+    <div class="booking-recap" id="bookingRecap"></div>
+
+    <div class="field">
+      <label for="inpName">Nombre completo</label>
+      <input type="text" id="inpName" placeholder="Ej: Juan Pérez">
+      <div class="field-error" id="errName">Ingresá tu nombre completo</div>
+    </div>
+    <div class="field">
+      <label for="inpPhone">Teléfono</label>
+      <input type="tel" id="inpPhone" placeholder="Ej: 11 2345 6789">
+      <div class="field-error" id="errPhone">Ingresá un teléfono válido</div>
+    </div>
+    <div class="field">
+      <label for="inpEmail">Email <span class="opt">(opcional)</span></label>
+      <input type="email" id="inpEmail" placeholder="Ej: juan@email.com">
+      <div class="field-error" id="errEmail">Ingresá un email válido</div>
+    </div>
+  </div>
+
+  <div class="nav-buttons">
+    <button class="btn btn-secondary" id="btnBack">Atrás</button>
+    <button class="btn btn-primary" id="btnNext">Confirmar reserva</button>
+  </div>
+
+</div>
+
+<script src="js/state.js"></script>
+<script src="js/tusDatos.js"></script>
+
+</body>
+</html>

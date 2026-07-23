@@ -1,0 +1,96 @@
+/* ---------- fecha y hora.html: Elegir fecha y hora ---------- */
+.date-strip{
+  display:flex;
+  gap:9px;
+  overflow-x:auto;
+  padding:2px 2px 12px;
+  margin-bottom:6px;
+  scrollbar-width:none;
+}
+.date-strip::-webkit-scrollbar{ display:none; }
+.date-chip{
+  flex:0 0 auto;
+  width:56px;
+  padding:11px 0;
+  border-radius:var(--radius-sm);
+  background:var(--surface-2);
+  border:1.5px solid var(--border);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  cursor:pointer;
+  color:var(--text);
+  transition:all .2s ease;
+}
+.date-chip .dow{ font-size:10.5px; color:var(--text-faint); text-transform:uppercase; letter-spacing:.5px; }
+.date-chip .dnum{ font-size:17px; font-weight:700; }
+.date-chip .dmonth{ font-size:9.5px; color:var(--text-faint); }
+.date-chip.selected{
+  background:var(--red);
+  border-color:var(--red);
+}
+.date-chip.selected .dow, .date-chip.selected .dmonth{ color:rgba(241,233,219,.75); }
+.date-chip.selected .dnum{ color:var(--cream); }
+.date-chip.disabled{
+  opacity:.35;
+  cursor:not-allowed;
+}
+
+.filter-row{
+  display:flex;
+  gap:8px;
+  margin:18px 0 14px;
+  flex-wrap:wrap;
+}
+.filter-pill{
+  padding:7px 14px;
+  border-radius:var(--radius-sm);
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  font-size:12.5px;
+  color:var(--text-dim);
+  cursor:pointer;
+  transition:all .2s ease;
+}
+.filter-pill.active{
+  background:rgba(156,43,37,.16);
+  border-color:var(--red);
+  color:var(--cream);
+  font-weight:600;
+}
+
+.slot-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:10px;
+}
+.slot-btn{
+  padding:11px 4px;
+  border-radius:var(--radius-sm);
+  background:var(--surface-2);
+  border:1.5px solid var(--border);
+  color:var(--text);
+  font-size:13.5px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all .2s ease;
+}
+.slot-btn.selected{
+  background:var(--red);
+  border-color:var(--red);
+  color:var(--cream);
+}
+.slot-btn.unavailable{
+  background:transparent;
+  color:var(--text-faint);
+  text-decoration:line-through;
+  cursor:not-allowed;
+  border-color:var(--border);
+}
+.empty-hint{
+  text-align:center;
+  color:var(--text-faint);
+  font-size:13px;
+  padding:30px 10px;
+}

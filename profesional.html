@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegí tu peluquero — Royal Barber</title>
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/profesional.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="topbar">
+    <a href="index.html" class="brand" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px;">
+      <div class="brand-mark">✂</div>
+      <div class="brand-text">
+        <span class="brand-name">Royal Barber</span>
+        <span class="brand-sub">Reserva de turno</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="progress" id="progress"></div>
+
+  <div class="content">
+    <h2 class="step-title">Elegí tu peluquero</h2>
+    <p class="step-subtitle">¿Con quién preferís cortarte?</p>
+    <div class="barber-list" id="barberList"></div>
+  </div>
+
+  <div class="nav-buttons">
+    <button class="btn btn-secondary" id="btnBack">Atrás</button>
+    <button class="btn btn-primary" id="btnNext" disabled>Siguiente</button>
+  </div>
+
+</div>
+
+<script src="js/state.js"></script>
+<script src="js/profesional.js"></script>
+
+</body>
+</html>
